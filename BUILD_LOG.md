@@ -18,3 +18,4 @@ One line per step.
 - Calm, large-type styles: soft green and amber, 58 px buttons, print view, 360 px layout.
 - Tested in a browser with faked services: search, ambiguous place, not found, empty form, function missing, seat service down, share link reopens from cache, keyboard. Fixed home links doing nothing on problem screens.
 - README: what it does, stack choice in two lines, local run, Netlify steps, refreshing examples.
+- Final checks: 54 tests pass, production build passes. Example data files still to be generated with npm run build:examples (services blocked from the build environment).
