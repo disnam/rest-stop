@@ -24,6 +24,7 @@ const form = {
 let current: AbortController | null = null;
 let mapHandle: MapHandle | null = null;
 let slowTimer: number | undefined;
+let focusLimit = false;
 
 function setScreen(html: string, focus = true) {
   mapHandle?.destroy();
@@ -120,6 +121,10 @@ function renderHome() {
     <div id="preview">${previewHtml()}</div>
   </section>`, false);
 
+  if (focusLimit) {
+    focusLimit = false;
+    $<HTMLInputElement>('#limits input:checked')?.focus();
+  }
   const f = $<HTMLFormElement>('#plan')!;
   f.addEventListener('change', (ev) => {
     const t = ev.target as HTMLInputElement;
@@ -421,8 +426,8 @@ function renderResult(ctx: ResultCtx) {
 
   $('#change-limit')!.addEventListener('click', (e) => {
     e.preventDefault();
+    focusLimit = true;
     go('#/');
-    window.setTimeout(() => $<HTMLInputElement>('#limits input:checked')?.focus(), 0);
   });
 
   $('#print')!.addEventListener('click', () => window.print());
@@ -524,4 +529,16 @@ async function route() {
 }
 
 window.addEventListener('hashchange', () => void route());
+// Links to home must work even when the address already says home (e.g. from a problem screen).
+document.addEventListener('click', (e) => {
+  const a = (e.target as Element).closest?.('a[href="#/"]');
+  if (!a || a.id === 'change-limit') return;
+  const h = location.hash;
+  if (h === '' || h === '#' || h === '#/') {
+    e.preventDefault();
+    current?.abort();
+    renderHome();
+    $('#main')?.focus();
+  }
+});
 void route();

@@ -16,3 +16,4 @@ One line per step.
 - Result strips: start-to-end line with seat and toilet marks and the longest gap highlighted; written seat-by-seat list.
 - Leaflet map (bundled, lazy-loaded) with OSM tiles and attribution: chosen route, other routes, seats, toilets, longest stretch, plan B.
 - Calm, large-type styles: soft green and amber, 58 px buttons, print view, 360 px layout.
+- Tested in a browser with faked services: search, ambiguous place, not found, empty form, function missing, seat service down, share link reopens from cache, keyboard. Fixed home links doing nothing on problem screens.
