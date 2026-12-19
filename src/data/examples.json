@@ -1,0 +1,30 @@
+[
+  {
+    "id": "london",
+    "city": "London",
+    "title": "King's Cross to the British Museum",
+    "from": { "label": "King's Cross Station, London", "lat": 51.53078, "lon": -0.12363 },
+    "to": { "label": "British Museum, Great Russell Street, London", "lat": 51.51897, "lon": -0.12634 }
+  },
+  {
+    "id": "berlin",
+    "city": "Berlin",
+    "title": "Brandenburg Gate to Berlin Cathedral",
+    "from": { "label": "Brandenburg Gate, Pariser Platz, Berlin", "lat": 52.51627, "lon": 13.37770 },
+    "to": { "label": "Berlin Cathedral, Am Lustgarten, Berlin", "lat": 52.51907, "lon": 13.40104 }
+  },
+  {
+    "id": "newyork",
+    "city": "New York",
+    "title": "Grand Central to Central Park",
+    "from": { "label": "Grand Central Terminal, 42nd Street, New York", "lat": 40.75273, "lon": -73.97723 },
+    "to": { "label": "Grand Army Plaza, Central Park, New York", "lat": 40.76436, "lon": -73.97313 }
+  },
+  {
+    "id": "vienna",
+    "city": "Vienna",
+    "title": "St Stephen's Cathedral to the City Hall",
+    "from": { "label": "St Stephen's Cathedral, Stephansplatz, Vienna", "lat": 48.20849, "lon": 16.37315 },
+    "to": { "label": "Vienna City Hall, Rathausplatz, Vienna", "lat": 48.21062, "lon": 16.35757 }
+  }
+]

@@ -7,3 +7,4 @@ One line per step.
 - Wrote failing tests first: geometry, longest gap, 25 m corridor, units, recommendation, share link, proxy key safety, Overpass.
 - Geometry (haversine, position along a route, simplify) and longest-gap logic with the 25 m corridor; tests pass.
 - Route analysis and recommendation wording (fits / one stretch too long), few-seats flag, plan B and 5 km check.
+- Share link: app state in the URL hash (walk or example, limit, unit, chosen route) with safe fallbacks.
