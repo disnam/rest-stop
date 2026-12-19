@@ -13,3 +13,4 @@ One line per step.
 - Live search pipeline (place search, routes, seats per route, plan B) with a 7-day browser cache.
 - Example builder script (npm run build:examples) that saves the four walks to src/data/examples/ via the same proxy code and Overpass client.
 - Home screen: one sentence, three inputs (limit choices, metres/feet), four example buttons and a live London preview.
+- Result strips: start-to-end line with seat and toilet marks and the longest gap highlighted; written seat-by-seat list.
