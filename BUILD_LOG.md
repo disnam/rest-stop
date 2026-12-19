@@ -5,3 +5,4 @@ One line per step.
 - Wrote PLAN.md: stack, screens, data shapes, test list and commit plan.
 - Scaffolded Vite + TypeScript + Vitest, netlify.toml (build: npm run build, publish: dist), .env.example and .gitignore.
 - Wrote failing tests first: geometry, longest gap, 25 m corridor, units, recommendation, share link, proxy key safety, Overpass.
+- Geometry (haversine, position along a route, simplify) and longest-gap logic with the 25 m corridor; tests pass.
