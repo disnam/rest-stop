@@ -9,6 +9,8 @@ describe('Overpass', () => {
     expect(q).toMatch(/around:\d+,/);
     expect(q).toContain('"amenity"="bench"');
     expect(q).toContain('"amenity"="toilets"');
+    expect(q).toContain('["bench"="yes"]');
+    expect(q).toContain('out center tags;');
   });
 
   it('keeps the query small for long routes', () => {
