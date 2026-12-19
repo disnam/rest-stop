@@ -108,15 +108,25 @@ describe('recommendation', () => {
     expect(v.detail).toBe('Every stretch is under 400 m.');
   });
 
-  it('says plainly when it does not fit', () => {
+  it('says plainly when one stretch does not fit', () => {
+    // seats at 200 and 400 on a 740 m route: gaps 200, 200, 340
+    const r = [route(740, [seat(200), seat(400)])];
+    const v = recommend(r.map((x, i) => analyseRoute(x, i, 200)), 200, 'm');
+    expect(v.anyFits).toBe(false);
+    expect(v.detail).toBe('One stretch is 340 m, longer than your 200 m.');
+  });
+
+  it('says plainly when several stretches do not fit', () => {
     const v = recommend(three.map((r, i) => analyseRoute(r, i, 100)), 100, 'm');
     expect(v.anyFits).toBe(false);
-    expect(v.detail).toBe('One stretch is 200 m, longer than your 100 m.');
+    expect(v.best).toBe(1);
+    expect(v.detail).toBe('The longest stretch is 200 m, longer than your 100 m.');
   });
 
   it('speaks feet when feet are chosen', () => {
-    const v = recommend(three.map((r, i) => analyseRoute(r, i, 100)), 100, 'ft');
-    expect(v.detail).toBe('One stretch is 660 ft, longer than your 330 ft.');
+    const r = [route(740, [seat(200), seat(400)])];
+    const v = recommend(r.map((x, i) => analyseRoute(x, i, 200)), 200, 'ft');
+    expect(v.detail).toBe('One stretch is 1,120 ft, longer than your 660 ft.');
   });
 
   it('breaks a tie with the shorter route', () => {
