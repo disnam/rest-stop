@@ -14,3 +14,4 @@ One line per step.
 - Example builder script (npm run build:examples) that saves the four walks to src/data/examples/ via the same proxy code and Overpass client.
 - Home screen: one sentence, three inputs (limit choices, metres/feet), four example buttons and a live London preview.
 - Result strips: start-to-end line with seat and toilet marks and the longest gap highlighted; written seat-by-seat list.
+- Leaflet map (bundled, lazy-loaded) with OSM tiles and attribution: chosen route, other routes, seats, toilets, longest stretch, plan B.
