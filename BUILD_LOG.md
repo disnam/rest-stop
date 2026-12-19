@@ -10,3 +10,4 @@ One line per step.
 - Share link: app state in the URL hash (walk or example, limit, unit, chosen route) with safe fallbacks.
 - Netlify Function proxy for openrouteservice routes and place search; key read from ORS_API_KEY, never echoed (tests cover success, echoed errors, network failure, missing key).
 - Overpass client: one corridor query per route, 10 s timeout, one retry on a second server, tag classification.
+- Live search pipeline (place search, routes, seats per route, plan B) with a 7-day browser cache.
